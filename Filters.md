@@ -18,7 +18,7 @@ For usage of filters need to specify them right below pin like in next example:
 
 ```
 
-Block 'filters:' can contain two types of blocks: `message` and `metadata`.
+Block `filters:` can contain two types of blocks: `message` and `metadata`.
 Metadata block can filter all messages by their metadata. It's can be timestamp or any another field like session_alias or property from map.
 Message block can filter messages by their content.  
 Each of those blocks can contain multiple blocks of filters. As example:
