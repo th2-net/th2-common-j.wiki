@@ -37,7 +37,7 @@ filters:
 ```
 Тew format filter works according to logical operator "**disjunction**" (**OR**).
 
-## Operation
+## Operations
 
 Field operation can take values: `EQUAL`, `NOT_EQUAL`, `EMPTY`, `NOT_EMPTY`, `WILDCARD`
 
