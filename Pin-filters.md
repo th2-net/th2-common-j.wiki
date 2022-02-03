@@ -3,7 +3,7 @@ This page is for explaination of filters logic
 
 For every pin can be used filters that will check dataflow for primary or secondary features.
 
-## Lets start
+## General
 For usage of filters need to specify them right below pin like in next example:
 
 ```yaml
