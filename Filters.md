@@ -35,10 +35,11 @@ filters:
         expected-value: fix-client2
         operation: EQUAL
 ```
-> Тew format filter works according to logical operator "disjunction" (OR).
+Тew format filter works according to logical operator "**disjunction**" (**OR**).
+
+## Operation
 
 Field operation can take values: `EQUAL`, `NOT_EQUAL`, `EMPTY`, `NOT_EMPTY`, `WILDCARD`
-
 
 * `EQUAL` / `NOT_EQUAL` - compares the two given fields based on the data/content
 * `EMPTY` / `NOT_EMPTY`- checks if the fields content is empty or not
@@ -60,3 +61,5 @@ Wildcard example:
 ```
 For incoming messages with aliases: `test1`, `test2`, `test3`, `test4`, `alias1`, `alias2` - 
 will match: `test1`, `test2`, `test3`, `test4`
+
+> Please note that `WILDCARD` can be used only in common 3.31.0 and highter
