@@ -25,7 +25,6 @@ Block `filters:` can contain two types of blocks: `message` and `metadata`.
 Each of those blocks can contain multiple blocks of filters. As example:
 
 ```yaml
-filters:
   filters:
     - metadata:
       - field-name: session_alias
