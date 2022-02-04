@@ -34,6 +34,7 @@ Each of those blocks can contain multiple blocks of filters. As example:
         expected-value: fix-client2
         operation: EQUAL
 ```
+> Multiple filters supports only for infra 1.7.0 and highter 
 Тew format filter works according to logical operator "**disjunction**" (**OR**).
 
 ## Operations
