@@ -35,6 +35,7 @@ Each of those blocks can contain multiple blocks of filters. As example:
         operation: EQUAL
 ```
 > Multiple filters supports only for infra 1.7.0 and highter 
+
 Тew format filter works according to logical operator "**disjunction**" (**OR**).
 
 ## Operations
